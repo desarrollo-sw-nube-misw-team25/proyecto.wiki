@@ -20,6 +20,12 @@ A continuación los links de las páginas principales:
 
 [Análisis de Capacidades](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/An%C3%A1lisis-de-Capacidades)
 
+[Arquitectura ](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/Arquitectura-de-software)
+
+[Postman](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/Documentaci%C3%B3n-en-Postman)
+
+[Video Demostración](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/Video-Demostraci%C3%B3n)
+
 ### Enlaces
 
 
