@@ -1,4 +1,4 @@
-## Arquitecura base de la aplicación
+## Arquitectura base de la aplicación
 
 ### UML de las clases y sus relaciones:
 
