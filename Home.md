@@ -18,7 +18,7 @@ Este repositorio presenta la solución al reto propuesto por la International FP
 
 A continuación los links de las páginas principales:
 
-[Check out this project](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/An%C3%A1lisis-de-Capacidades)
+[Análisis de Capacidades](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki/An%C3%A1lisis-de-Capacidades)
 
 ### Enlaces
 
