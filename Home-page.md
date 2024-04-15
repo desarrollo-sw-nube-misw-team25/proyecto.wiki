@@ -18,9 +18,6 @@ Este repositorio presenta la solución al reto propuesto por la International FP
 
 A continuación los links de las páginas principales:
 
-### Prerequisites
+### Enlaces
 
-What things you need to install the software and how to install them:
 
-```bash
-commands to install software
