@@ -11,3 +11,6 @@ Podrá leer el análisis Completo en el siguiente pdf.
 
 
 [E1-Plan_de_analisis_de_capacidad.pdf](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/files/14976657/E1-Plan_de_analisis_de_capacidad.pdf)
+
+
+[home](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki)
