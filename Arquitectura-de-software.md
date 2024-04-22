@@ -16,7 +16,8 @@
 
 ## Entrega 2
 
-![image](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/assets/69701714/2c69875c-76e3-465a-9263-cd8fd1fa59ea)
+![image](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/assets/69701714/9392f45d-505a-4364-80ec-6368ccf587fb)
+
 
 En la nueva arquitectura implementada, se ha desplegado un conjunto de tres servicios principales en un entorno de Compute Engine de Google Cloud:
 
