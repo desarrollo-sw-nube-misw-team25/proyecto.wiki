@@ -16,5 +16,14 @@
 
 ## Entrega 2
 
+![image](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/assets/69701714/2c69875c-76e3-465a-9263-cd8fd1fa59ea)
+
+En la nueva arquitectura implementada, se ha desplegado un conjunto de tres servicios principales en un entorno de Compute Engine de Google Cloud:
+
+* Worker: Este componente es crucial para la manipulación de vídeos. Utiliza una API desarrollada en Flask que, al ser invocada a través de su endpoint, accede a un almacenamiento NFS para procesar el vídeo. Una vez procesado, el vídeo se almacena en la ubicación especificada. Este proceso garantiza la eficiencia y automatización del manejo de vídeo.
+* Almacenamiento NFS: Hemos configurado un sistema de almacenamiento NFS en una instancia de Compute Engine. Este sistema es accesible tanto por el Worker como por el servidor web, permitiendo una interacción fluida y segura para cargar, procesar y descargar vídeos según sea necesario. La centralización del almacenamiento facilita la gestión y el acceso a los archivos.
+* Servidor web: Actúa como el núcleo y el punto de acceso principal de la aplicación. Todas las interacciones con la aplicación se canalizan a través de este servidor, que se apoya en un Broker de Redis y un worker de Celery para gestionar y delegar las tareas de procesamiento de vídeo al Worker. Este diseño no solo centraliza las operaciones críticas sino que también optimiza el flujo de trabajo de procesamiento.
+
+Además, la arquitectura incluye un servicio de Cloud SQL, utilizado para almacenar todos los datos de la aplicación, excepto los vídeos. Esta separación de almacenamiento asegura que la información crítica de la aplicación se maneje de manera eficiente y segura, mientras que los archivos de vídeo se gestionan de manera óptima en un sistema de almacenamiento especializado.
 
 [home](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki)
