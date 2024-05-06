@@ -28,3 +28,12 @@ En la nueva arquitectura implementada, se ha desplegado un conjunto de tres serv
 Además, la arquitectura incluye un servicio de Cloud SQL, utilizado para almacenar todos los datos de la aplicación, excepto los vídeos. Esta separación de almacenamiento asegura que la información crítica de la aplicación se maneje de manera eficiente y segura, mientras que los archivos de vídeo se gestionan de manera óptima en un sistema de almacenamiento especializado.
 
 [home](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki)
+
+
+## Entrega 3
+
+# DOCUMENTACIÓN – ARQUITECTURA DE LA APLICACIÓN - ENTREGA 3
+
+[Arquitectura aplicación entrega 3.pdf](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/files/15218018/Arquitectura.aplicacion.entrega.3.pdf)
+
+ 
