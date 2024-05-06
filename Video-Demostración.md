@@ -9,6 +9,6 @@
 
 ## Entrega 3
 
-[home](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/wiki)
+[Video demostración 3](https://youtu.be/s5juGxueh40)
 
 
