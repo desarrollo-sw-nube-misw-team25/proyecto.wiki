@@ -42,6 +42,8 @@ Además, la arquitectura incluye un servicio de Cloud SQL, utilizado para almace
 
 ### DOCUMENTACIÓN – ARQUITECTURA DE LA APLICACIÓN - ENTREGA 4
 
+[Arquitectura_aplicacion_entrega_4.docx](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/files/15454034/Arquitectura_aplicacion_entrega_4.docx)
+
 ### Diagrama
 
 ![image](https://github.com/desarrollo-sw-nube-misw-team25/proyecto/assets/69701714/1faa7e0a-fb3d-40bc-a7d6-440e0eb15e0c)
